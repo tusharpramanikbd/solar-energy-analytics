@@ -1,3 +1,5 @@
+#!/usr/bin/env python3
+
 from src.collect_weather import collect_weather
 from src.collect_solar import collect_solar
 from src.collect_statistics import collect_statistics
@@ -61,7 +63,7 @@ def bootstrap():
 
         print("Bootstrap completed successfully!")
 
-    except (mysql.connector.Error, RuntimeError, ValueError, KeyError, FileNotFoundError) as error:
+    except (RuntimeError, ValueError, KeyError, FileNotFoundError) as error:
         print(f"Bootstrap failed: {error}")
 
     finally:
